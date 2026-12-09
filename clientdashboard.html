@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client Performance Reporting Dashboard | Prama Danawira</title>
+    <meta name="description" content="Live proof-of-work Meta Ads client reporting dashboard: actual ad spend, CPL, WhatsApp reply rate, booking rate, and multi-period trend tracking.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                    colors: {
+                        ink: {
+                            950: '#090E1A',
+                            900: '#0F172A',
+                            800: '#1E293B',
+                            600: '#475569',
+                            500: '#64748B',
+                        },
+                        canvas: '#F8F9FB',
+                        accent: {
+                            50: '#EFF6FF',
+                            100: '#DBEAFE',
+                            200: '#BFDBFE',
+                            500: '#2563EB',
+                            600: '#1D4ED8',
+                            700: '#1E40AF',
+                            900: '#172554',
+                        }
+                    },
+                    boxShadow: {
+                        'soft': '0 1px 2px rgba(9, 14, 26, 0.04), 0 8px 24px -8px rgba(9, 14, 26, 0.06)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body { background-color: #F8F9FB; color: #0F172A; }
+        h1, h2, h3, h4, .font-display { font-family: 'Plus Jakarta Sans', 'Inter', sans-serif; letter-spacing: -0.025em; }
+        .tabular-nums { font-variant-numeric: tabular-nums; }
+        .nav-blur { background: rgba(248, 249, 251, 0.9); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+        .glass-card {
+            background: #FFFFFF;
+            border: 1px solid #E2E8F0;
+            border-radius: 1rem;
+            box-shadow: 0 1px 2px rgba(9, 14, 26, 0.04), 0 8px 24px -8px rgba(9, 14, 26, 0.06);
+        }
+        .progress-bar-bg { background-color: #F1F5F9; border-radius: 999px; overflow: hidden; height: 0.65rem; }
+        .progress-bar-fill { height: 100%; border-radius: 999px; transition: width 0.8s ease-in-out; }
+        .table-container::-webkit-scrollbar { height: 8px; }
+        .table-container::-webkit-scrollbar-track { background: #F1F5F9; border-radius: 4px; }
+        .table-container::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 4px; }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-accent-100 selection:text-accent-900">
+
+    <!-- Sticky Portfolio Navigation -->
+    <header class="nav-blur sticky top-0 z-50 border-b border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+            <a href="index.html" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-white border border-slate-200 hover:border-accent-500 text-sm font-semibold text-ink-900 hover:text-accent-600 transition-colors shadow-sm">
+                <i class="ph ph-arrow-left text-base"></i>
+                <span>Back to Portfolio</span>
+            </a>
+
+            <div class="hidden md:flex items-center gap-2.5 text-xs font-semibold text-ink-500">
+                <span class="w-6 h-6 rounded-md bg-ink-950 text-white font-display font-extrabold text-[11px] flex items-center justify-center">PD</span>
+                <span>Client Confidential Reporting Dashboard &middot; Proof of Work</span>
+                <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-slate-100 text-ink-600 border border-slate-200">
+                    <i class="ph ph-lock-simple text-xs"></i> Anonymized Data
+                </span>
+            </div>
+
+            <a href="https://wa.me/6281284942940?text=Hi%20Prama%2C%20I%20reviewed%20your%20Client%20Reporting%20Dashboard%20and%20would%20like%20to%20discuss%20Meta%20Ads%20and%20automated%20reporting." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-ink-950 hover:bg-accent-600 text-white px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-colors">
+                <span>Work With Me</span>
+                <i class="ph ph-arrow-up-right"></i>
+            </a>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
+
+        <!-- Dashboard Header -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+            <div>
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent-50 border border-accent-100 text-accent-700 text-xs font-bold uppercase tracking-wider mb-3">
+                    <i class="ph ph-chart-bar text-sm"></i>
+                    <span>Live Reporting Proof &middot; Singapore Real Estate</span>
+                </div>
+                <h1 class="font-display text-2xl sm:text-3xl font-extrabold text-ink-950">Client Confidential Performance Dashboard</h1>
+                <p class="text-sm text-ink-600 mt-1">Meta Ads budget used, cost per lead, automated CRM replies, appointment bookings, and multi-period trend tracking.</p>
+            </div>
+        </div>
+
+        <!-- Period Banner -->
+        <div class="bg-accent-50 border border-accent-200 rounded-xl p-4 mb-8 flex items-start gap-3">
+            <i class="ph ph-info text-accent-600 text-lg mt-0.5 shrink-0"></i>
+            <div class="text-xs sm:text-sm text-accent-900">
+                <p><strong>Ad report through 27 Sep 2026</strong> &middot; Currently viewing: <strong>30 Jun&ndash;29 Jul 2026</strong> &middot; All reported weeks &middot; Currency: <strong>SGD</strong></p>
+            </div>
+        </div>
+
+        <!-- 5 KPI Cards -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 mb-6">
+            <div class="glass-card p-5 hover:border-accent-200 transition-colors">
+                <p class="text-xs font-semibold text-ink-500 uppercase tracking-wider mb-1">Meta Ads Budget Used</p>
+                <p class="font-display text-2xl font-extrabold text-ink-950 tabular-nums mb-1.5">S$2,838.51</p>
+                <p class="text-xs text-ink-500 flex items-center gap-1"><i class="ph ph-wallet text-ink-500"></i> Actual ad spend in period</p>
+            </div>
+
+            <div class="glass-card p-5 hover:border-accent-200 transition-colors">
+                <p class="text-xs font-semibold text-ink-500 uppercase tracking-wider mb-1">Cost Per Lead</p>
+                <p class="font-display text-2xl font-extrabold text-accent-600 tabular-nums mb-1.5">S$45.06</p>
+                <p class="text-xs text-ink-500 flex items-center gap-1"><i class="ph ph-target text-ink-500"></i> 63 Meta leads (Spend &divide; Leads)</p>
+            </div>
+
+            <div class="glass-card p-5 hover:border-accent-200 transition-colors">
+                <p class="text-xs font-semibold text-ink-500 uppercase tracking-wider mb-1">Reply Rate</p>
+                <p class="font-display text-2xl font-extrabold text-emerald-600 tabular-nums mb-1.5">54.1%</p>
+                <p class="text-xs text-ink-500 flex items-center gap-1"><i class="ph ph-chat-circle-dots text-ink-500"></i> 33 replies &divide; 61 tracker leads</p>
+            </div>
+
+            <div class="glass-card p-5 hover:border-accent-200 transition-colors">
+                <p class="text-xs font-semibold text-ink-500 uppercase tracking-wider mb-1">Book Rate</p>
+                <p class="font-display text-2xl font-extrabold text-ink-950 tabular-nums mb-1.5">14.8%</p>
+                <p class="text-xs text-ink-500 flex items-center gap-1"><i class="ph ph-calendar-check text-ink-500"></i> 9 bookings &divide; 61 tracker leads</p>
+            </div>
+
+            <div class="glass-card p-5 hover:border-accent-200 transition-colors">
+                <p class="text-xs font-semibold text-ink-500 uppercase tracking-wider mb-1">Cost Per Book</p>
+                <p class="font-display text-2xl font-extrabold text-ink-950 tabular-nums mb-1.5">S$315.39</p>
+                <p class="text-xs text-ink-500 flex items-center gap-1"><i class="ph ph-currency-dollar text-ink-500"></i> Ad spend &divide; 9 bookings</p>
+            </div>
+        </div>
+
+        <!-- Reporting Notes -->
+        <div class="text-xs text-ink-500 mb-8 space-y-1 bg-white/70 border border-slate-200/80 rounded-xl p-4">
+            <p>Budget used reflects actual spend; reply and book rates use matched CRM tracker leads received in the same campaign and dates (including PA and agent responses).</p>
+            <p>4 booking fields are blank and not treated as confirmed &ldquo;No&rdquo;. This snapshot contains 63 Meta leads and 61 matched tracker records.</p>
+        </div>
+
+        <!-- Charts & Funnel Row -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-10">
+            <!-- Weekly Lead Volume -->
+            <div class="glass-card p-6 flex flex-col">
+                <div class="mb-4 flex justify-between items-start gap-2">
+                    <div>
+                        <h2 class="font-display text-lg font-bold text-ink-950">Weekly Lead Volume</h2>
+                        <p class="text-xs text-ink-500">30 Jun&ndash;29 Jul 2026 &middot; Selected campaign</p>
+                    </div>
+                    <span class="bg-accent-50 text-accent-700 border border-accent-100 text-xs font-bold px-3 py-1 rounded-full">
+                        63 Total Leads
+                    </span>
+                </div>
+                <div class="flex-grow relative h-64 w-full">
+                    <canvas id="weeklyChart"></canvas>
+                </div>
+            </div>
+
+            <!-- Lead to Booking Funnel -->
+            <div class="glass-card p-6">
+                <div class="mb-5">
+                    <h2 class="font-display text-lg font-bold text-ink-950">From Lead to Booking</h2>
+                    <p class="text-xs text-ink-500">CRM tracker records received in selected period (61 matched)</p>
+                </div>
+
+                <div class="space-y-4">
+                    <div>
+                        <div class="flex justify-between text-sm mb-1">
+                            <span class="font-medium text-ink-800">Total Leads</span>
+                            <span class="font-bold text-ink-950 tabular-nums">61</span>
+                        </div>
+                        <div class="progress-bar-bg"><div class="progress-bar-fill" style="width: 100%; background-color: #94A3B8;"></div></div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between text-sm mb-1">
+                            <span class="font-medium text-ink-800">Contacted</span>
+                            <span class="font-bold text-ink-950 tabular-nums">57 <span class="text-xs font-normal text-ink-500">(93.4%)</span></span>
+                        </div>
+                        <div class="progress-bar-bg"><div class="progress-bar-fill" style="width: 93.4%; background-color: #2563EB;"></div></div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between text-sm mb-1">
+                            <span class="font-medium text-ink-800">Replied</span>
+                            <span class="font-bold text-ink-950 tabular-nums">33 <span class="text-xs font-normal text-ink-500">(54.1%)</span></span>
+                        </div>
+                        <div class="progress-bar-bg"><div class="progress-bar-fill" style="width: 54.1%; background-color: #1D4ED8;"></div></div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between text-sm mb-1">
+                            <span class="font-medium text-ink-800">Booked</span>
+                            <span class="font-bold text-ink-950 tabular-nums">9 <span class="text-xs font-normal text-ink-500">(14.8%)</span></span>
+                        </div>
+                        <div class="progress-bar-bg"><div class="progress-bar-fill" style="width: 14.8%; background-color: #10B981;"></div></div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between text-sm mb-1">
+                            <span class="font-medium text-ink-800">Attended</span>
+                            <span class="font-bold text-ink-950 tabular-nums">8 <span class="text-xs font-normal text-ink-500">(13.1%)</span></span>
+                        </div>
+                        <div class="progress-bar-bg"><div class="progress-bar-fill" style="width: 13.1%; background-color: #059669;"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Campaign Overview Table -->
+        <h2 class="font-display text-xl font-extrabold text-ink-950 mb-4">Campaign Breakdown</h2>
+        <div class="glass-card overflow-hidden mb-10">
+            <div class="px-6 py-3.5 border-b border-slate-200 bg-canvas flex justify-between items-center">
+                <span class="text-sm font-semibold text-ink-800">30 Jun&ndash;29 Jul 2026</span>
+                <span class="text-xs text-ink-500">11 ad report rows</span>
+            </div>
+            <div class="table-container overflow-x-auto">
+                <table class="min-w-full divide-y divide-slate-200 text-sm">
+                    <thead class="bg-white">
+                        <tr>
+                            <th scope="col" class="px-6 py-3.5 text-left font-semibold text-ink-900">Campaign</th>
+                            <th scope="col" class="px-6 py-3.5 text-right font-semibold text-ink-900">Budget Used</th>
+                            <th scope="col" class="px-6 py-3.5 text-center font-semibold text-ink-900">Meta Leads</th>
+                            <th scope="col" class="px-6 py-3.5 text-right font-semibold text-ink-900">CPL</th>
+                            <th scope="col" class="px-6 py-3.5 text-left font-semibold text-ink-900">Reply Rate</th>
+                            <th scope="col" class="px-6 py-3.5 text-left font-semibold text-ink-900">Book Rate</th>
+                            <th scope="col" class="px-6 py-3.5 text-right font-semibold text-ink-900">Cost/Book</th>
+                            <th scope="col" class="px-6 py-3.5 text-center font-semibold text-ink-900">Attended</th>
+                            <th scope="col" class="px-6 py-3.5 text-left font-semibold text-ink-900">Status</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-200 bg-white tabular-nums">
+                        <tr class="hover:bg-slate-50 transition-colors">
+                            <td class="px-6 py-4 whitespace-nowrap font-semibold text-ink-950">Thomson Reserve</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-right text-ink-800">S$1,238.30</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-center text-ink-800">34</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-right font-semibold text-emerald-600">S$36.42</td>
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <div class="text-ink-950 font-semibold">62.5%</div>
+                                <div class="text-xs text-ink-500">20 / 32</div>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <div class="text-ink-950 font-semibold">21.9%</div>
+                                <div class="text-xs text-ink-500">7 / 32 &middot; 1 blank</div>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap text-right text-ink-800">S$176.90</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-center text-ink-800">6</td>
+                            <td class="px-6 py-4 whitespace-nowrap"><span class="px-2.5 py-1 text-xs font-semibold bg-emerald-50 text-emerald-700 rounded-full border border-emerald-200">Running</span></td>
+                        </tr>
+                        <tr class="hover:bg-slate-50 transition-colors">
+                            <td class="px-6 py-4 whitespace-nowrap font-semibold text-ink-950">Lucerne Grand</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-right text-ink-800">S$995.73</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-center text-ink-800">17</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-right text-ink-800">S$58.57</td>
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <div class="text-ink-950 font-semibold">52.9%</div>
+                                <div class="text-xs text-ink-500">9 / 17</div>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <div class="text-ink-950 font-semibold">0.0%</div>
+                                <div class="text-xs text-ink-500">0 / 17 &middot; 3 blank</div>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap text-right text-slate-400">&mdash;</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-center text-ink-800">0</td>
+                            <td class="px-6 py-4 whitespace-nowrap"><span class="px-2.5 py-1 text-xs font-semibold bg-emerald-50 text-emerald-700 rounded-full border border-emerald-200">Running</span></td>
+                        </tr>
+                        <tr class="hover:bg-slate-50 transition-colors">
+                            <td class="px-6 py-4 whitespace-nowrap font-semibold text-ink-950">Personal Branding</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-right text-ink-800">S$604.48</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-center text-ink-800">12</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-right text-ink-800">S$50.37</td>
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <div class="text-ink-950 font-semibold">33.3%</div>
+                                <div class="text-xs text-ink-500">4 / 12</div>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <div class="text-ink-950 font-semibold">16.7%</div>
+                                <div class="text-xs text-ink-500">2 / 12</div>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap text-right text-ink-800">S$302.24</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-center text-ink-800">2</td>
+                            <td class="px-6 py-4 whitespace-nowrap"><span class="px-2.5 py-1 text-xs font-semibold bg-emerald-50 text-emerald-700 rounded-full border border-emerald-200">Running</span></td>
+                        </tr>
+                        <tr class="hover:bg-slate-50 transition-colors text-slate-400">
+                            <td class="px-6 py-3.5 whitespace-nowrap font-medium text-ink-500">Post Launch</td>
+                            <td class="px-6 py-3.5 whitespace-nowrap text-right">&mdash;</td>
+                            <td class="px-6 py-3.5 whitespace-nowrap text-center">&mdash;</td>
+                            <td class="px-6 py-3.5 whitespace-nowrap text-right">&mdash;</td>
+                            <td class="px-6 py-3.5 whitespace-nowrap">0 / 0</td>
+                            <td class="px-6 py-3.5 whitespace-nowrap">0 / 0</td>
+                            <td class="px-6 py-3.5 whitespace-nowrap text-right">&mdash;</td>
+                            <td class="px-6 py-3.5 whitespace-nowrap text-center">0</td>
+                            <td class="px-6 py-3.5 whitespace-nowrap"><span class="px-2.5 py-1 text-xs font-medium bg-slate-100 text-ink-500 rounded-full border border-slate-200">No row</span></td>
+                        </tr>
+                        <tr class="hover:bg-slate-50 transition-colors text-slate-400">
+                            <td class="px-6 py-3.5 whitespace-nowrap font-medium text-ink-500">Northern EC</td>
+                            <td class="px-6 py-3.5 whitespace-nowrap text-right">&mdash;</td>
+                            <td class="px-6 py-3.5 whitespace-nowrap text-center">&mdash;</td>
+                            <td class="px-6 py-3.5 whitespace-nowrap text-right">&mdash;</td>
+                            <td class="px-6 py-3.5 whitespace-nowrap">0 / 0</td>
+                            <td class="px-6 py-3.5 whitespace-nowrap">0 / 0</td>
+                            <td class="px-6 py-3.5 whitespace-nowrap text-right">&mdash;</td>
+                            <td class="px-6 py-3.5 whitespace-nowrap text-center">0</td>
+                            <td class="px-6 py-3.5 whitespace-nowrap"><span class="px-2.5 py-1 text-xs font-medium bg-slate-100 text-ink-500 rounded-full border border-slate-200">No row</span></td>
+                        </tr>
+                        <tr class="hover:bg-slate-50 transition-colors text-slate-400">
+                            <td class="px-6 py-3.5 whitespace-nowrap font-medium text-ink-500">Hougang Central GLS</td>
+                            <td class="px-6 py-3.5 whitespace-nowrap text-right">&mdash;</td>
+                            <td class="px-6 py-3.5 whitespace-nowrap text-center">&mdash;</td>
+                            <td class="px-6 py-3.5 whitespace-nowrap text-right">&mdash;</td>
+                            <td class="px-6 py-3.5 whitespace-nowrap">0 / 0</td>
+                            <td class="px-6 py-3.5 whitespace-nowrap">0 / 0</td>
+                            <td class="px-6 py-3.5 whitespace-nowrap text-right">&mdash;</td>
+                            <td class="px-6 py-3.5 whitespace-nowrap text-center">0</td>
+                            <td class="px-6 py-3.5 whitespace-nowrap"><span class="px-2.5 py-1 text-xs font-medium bg-slate-100 text-ink-500 rounded-full border border-slate-200">No row</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="px-6 py-3 border-t border-slate-200 bg-canvas text-xs text-ink-500">
+                Rates show recorded replies or bookings &divide; tracker leads. Cost per book reflects ad spend only.
+            </div>
+        </div>
+
+        <!-- Reporting Period Comparison -->
+        <h2 class="font-display text-xl font-extrabold text-ink-950 mb-1">Reporting Period Comparison</h2>
+        <p class="text-xs text-ink-500 mb-4">Full periods &middot; selected campaign &middot; matched lead-received dates (Jun&ndash;Sep 2026)</p>
+
+        <div class="grid grid-cols-1 xl:grid-cols-3 gap-6 mb-12">
+            <div class="glass-card overflow-hidden xl:col-span-2">
+                <div class="table-container overflow-x-auto">
+                    <table class="min-w-full divide-y divide-slate-200 text-sm tabular-nums">
+                        <thead class="bg-canvas">
+                            <tr>
+                                <th scope="col" class="px-6 py-3.5 text-left font-semibold text-ink-900">Period</th>
+                                <th scope="col" class="px-6 py-3.5 text-right font-semibold text-ink-900">Budget Used</th>
+                                <th scope="col" class="px-6 py-3.5 text-center font-semibold text-ink-900">Leads</th>
+                                <th scope="col" class="px-6 py-3.5 text-right font-semibold text-ink-900">CPL</th>
+                                <th scope="col" class="px-6 py-3.5 text-left font-semibold text-ink-900">Reply Rate</th>
+                                <th scope="col" class="px-6 py-3.5 text-left font-semibold text-ink-900">Book Rate</th>
+                                <th scope="col" class="px-6 py-3.5 text-right font-semibold text-ink-900">Cost/Book</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-200 bg-white">
+                            <tr class="hover:bg-slate-50 transition-colors">
+                                <td class="px-6 py-4 whitespace-nowrap">
+                                    <div class="font-semibold text-ink-950">June Report</div>
+                                    <div class="text-xs text-ink-500">1&ndash;29 Jun 2026</div>
+                                </td>
+                                <td class="px-6 py-4 whitespace-nowrap text-right text-ink-800">S$1,664.89</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-center font-semibold text-ink-800">25</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-right text-ink-800">S$66.60</td>
+                                <td class="px-6 py-4 whitespace-nowrap">
+                                    <div class="font-semibold text-emerald-600">76.9%</div>
+                                    <div class="text-xs text-ink-500">20 / 26</div>
+                                </td>
+                                <td class="px-6 py-4 whitespace-nowrap">
+                                    <div class="font-semibold text-emerald-600">50.0%</div>
+                                    <div class="text-xs text-ink-500">13 / 26 &middot; 2 blank</div>
+                                </td>
+                                <td class="px-6 py-4 whitespace-nowrap text-right font-semibold text-ink-900">S$128.07</td>
+                            </tr>
+                            <tr class="bg-accent-50/70 border-l-4 border-accent-600">
+                                <td class="px-6 py-4 whitespace-nowrap">
+                                    <div class="font-bold text-accent-900">July Report (Active)</div>
+                                    <div class="text-xs text-accent-700">30 Jun&ndash;29 Jul 2026</div>
+                                </td>
+                                <td class="px-6 py-4 whitespace-nowrap text-right font-semibold text-accent-900">S$2,838.51</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-center font-bold text-accent-900">63</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-right font-semibold text-accent-900">S$45.06</td>
+                                <td class="px-6 py-4 whitespace-nowrap">
+                                    <div class="font-bold text-accent-900">54.1%</div>
+                                    <div class="text-xs text-accent-700">33 / 61</div>
+                                </td>
+                                <td class="px-6 py-4 whitespace-nowrap">
+                                    <div class="font-bold text-accent-900">14.8%</div>
+                                    <div class="text-xs text-accent-700">9 / 61 &middot; 4 blank</div>
+                                </td>
+                                <td class="px-6 py-4 whitespace-nowrap text-right font-bold text-accent-900">S$315.39</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition-colors">
+                                <td class="px-6 py-4 whitespace-nowrap">
+                                    <div class="font-semibold text-ink-950">August Report</div>
+                                    <div class="text-xs text-ink-500">30 Jul&ndash;31 Aug 2026</div>
+                                </td>
+                                <td class="px-6 py-4 whitespace-nowrap text-right text-ink-800">S$3,215.39</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-center font-semibold text-ink-800">52</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-right text-ink-800">S$61.83</td>
+                                <td class="px-6 py-4 whitespace-nowrap">
+                                    <div class="font-semibold text-ink-950">55.1%</div>
+                                    <div class="text-xs text-ink-500">27 / 49</div>
+                                </td>
+                                <td class="px-6 py-4 whitespace-nowrap">
+                                    <div class="font-semibold text-ink-950">32.7%</div>
+                                    <div class="text-xs text-ink-500">16 / 49 &middot; 2 blank</div>
+                                </td>
+                                <td class="px-6 py-4 whitespace-nowrap text-right font-semibold text-ink-900">S$200.96</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition-colors">
+                                <td class="px-6 py-4 whitespace-nowrap">
+                                    <div class="font-semibold text-ink-950">September Report</div>
+                                    <div class="text-xs text-ink-500">1&ndash;27 Sep 2026</div>
+                                </td>
+                                <td class="px-6 py-4 whitespace-nowrap text-right text-ink-800">S$1,486.78</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-center font-semibold text-ink-800">20</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-right text-ink-800">S$74.34</td>
+                                <td class="px-6 py-4 whitespace-nowrap">
+                                    <div class="font-semibold text-ink-950">36.8%</div>
+                                    <div class="text-xs text-ink-500">7 / 19</div>
+                                </td>
+                                <td class="px-6 py-4 whitespace-nowrap">
+                                    <div class="font-semibold text-ink-950">21.1%</div>
+                                    <div class="text-xs text-ink-500">4 / 19 &middot; 1 blank</div>
+                                </td>
+                                <td class="px-6 py-4 whitespace-nowrap text-right font-semibold text-ink-900">S$371.70</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Spend vs Leads Trend -->
+            <div class="glass-card p-6 flex flex-col justify-center">
+                <h3 class="font-display text-sm font-bold text-ink-950 mb-4 text-center">Spend vs. Leads Trend</h3>
+                <div class="relative h-52 w-full">
+                    <canvas id="trendChart"></canvas>
+                </div>
+                <p class="mt-4 text-[11px] text-ink-500 text-center leading-relaxed">
+                    Periods reflect exact campaign reporting windows and matched CRM tracker snapshots.
+                </p>
+            </div>
+        </div>
+
+        <!-- Closing CTA -->
+        <div class="bg-ink-950 text-white rounded-3xl p-8 sm:p-10 text-center">
+            <p class="text-xs font-bold uppercase tracking-[0.14em] text-accent-200 mb-2">Prama Danawira &middot; Performance Marketer, Strategic Media Buyer &amp; AI Automation Specialist</p>
+            <h2 class="font-display text-2xl sm:text-3xl font-extrabold mb-3">Want Full Attribution From Ad Spend to Booked Appointments?</h2>
+            <p class="text-sm sm:text-base text-slate-300 max-w-xl mx-auto mb-7">
+                Every campaign I manage pairs transparent client reporting with automated CRM tracking so you always see true cost per booked call.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-3">
+                <a href="https://wa.me/6281284942940?text=Hi%20Prama%2C%20I%27d%20like%20to%20discuss%20Meta%20Ads%20and%20automated%20client%20reporting." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-accent-600 hover:bg-accent-500 text-white px-6 py-3 rounded-xl font-semibold text-sm transition-colors">
+                    <i class="ph ph-whatsapp-logo text-lg"></i>
+                    <span>Work With Me on WhatsApp</span>
+                </a>
+                <a href="index.html#case-studies" class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white border border-white/15 px-6 py-3 rounded-xl font-semibold text-sm transition-colors">
+                    <i class="ph ph-arrow-left"></i>
+                    <span>Back to All Case Studies</span>
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="border-t border-slate-200 bg-white py-6 px-4 sm:px-6 mt-10">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-ink-500">
+            <p>&copy; 2026 Prama Danawira &middot; Performance Marketer, Strategic Media Buyer &amp; AI Automation Specialist</p>
+            <a href="index.html" class="font-semibold text-ink-900 hover:text-accent-600 transition-colors">&larr; Back to Portfolio</a>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const ctxWeekly = document.getElementById('weeklyChart')?.getContext('2d');
+            if (ctxWeekly) {
+                new Chart(ctxWeekly, {
+                    type: 'bar',
+                    data: {
+                        labels: ['30 Jun–5 Jul', '6–12 Jul', '13–19 Jul', '20–29 Jul'],
+                        datasets: [{
+                            label: 'Leads',
+                            data: [12, 18, 8, 25],
+                            backgroundColor: '#1D4ED8',
+                            borderRadius: 6,
+                            barPercentage: 0.55
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: {
+                            legend: { display: false },
+                            tooltip: {
+                                backgroundColor: '#090E1A',
+                                padding: 10,
+                                displayColors: false
+                            }
+                        },
+                        scales: {
+                            y: { beginAtZero: true, grid: { color: '#F1F5F9' }, ticks: { color: '#64748B', font: { family: 'Inter', size: 11 } } },
+                            x: { grid: { display: false }, ticks: { color: '#475569', font: { family: 'Inter', size: 11, weight: '600' } } }
+                        }
+                    }
+                });
+            }
+
+            const ctxTrend = document.getElementById('trendChart')?.getContext('2d');
+            if (ctxTrend) {
+                new Chart(ctxTrend, {
+                    type: 'line',
+                    data: {
+                        labels: ['Jun', 'Jul', 'Aug', 'Sep'],
+                        datasets: [
+                            {
+                                type: 'line',
+                                label: 'Leads',
+                                data: [25, 63, 52, 20],
+                                borderColor: '#1D4ED8',
+                                backgroundColor: '#1D4ED8',
+                                borderWidth: 2.5,
+                                tension: 0.35,
+                                yAxisID: 'y1',
+                                pointBackgroundColor: '#FFFFFF',
+                                pointBorderWidth: 2,
+                                pointRadius: 4
+                            },
+                            {
+                                type: 'bar',
+                                label: 'Budget (S$)',
+                                data: [1664.89, 2838.51, 3215.39, 1486.78],
+                                backgroundColor: 'rgba(15, 23, 42, 0.12)',
+                                borderColor: 'rgba(15, 23, 42, 0.25)',
+                                borderWidth: 1,
+                                borderRadius: 5,
+                                yAxisID: 'y',
+                                barPercentage: 0.5
+                            }
+                        ]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        interaction: { mode: 'index', intersect: false },
+                        plugins: {
+                            legend: {
+                                display: true,
+                                position: 'top',
+                                labels: { font: { family: 'Inter', size: 11 }, boxWidth: 10, usePointStyle: true }
+                            },
+                            tooltip: { backgroundColor: '#090E1A' }
+                        },
+                        scales: {
+                            x: { grid: { display: false }, ticks: { color: '#475569', font: { weight: '600' } } },
+                            y: { type: 'linear', position: 'left', grid: { color: '#F1F5F9' }, ticks: { display: false } },
+                            y1: { type: 'linear', display: false, position: 'right', grid: { drawOnChartArea: false } }
+                        }
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>

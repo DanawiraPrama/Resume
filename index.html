@@ -1,0 +1,1307 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prama Danawira | Performance Marketer, Strategic Media Buyer &amp; AI Automation Specialist</title>
+    <meta name="description" content="Prama Danawira — Performance Marketer, Strategic Media Buyer, and AI Automation Specialist with 13+ years of commercial experience scaling Meta Ads, Google Ads, CRO, and Make.com/n8n CRM workflows.">
+    <meta property="og:title" content="Prama Danawira | Performance Marketing &amp; AI Automation">
+    <meta property="og:description" content="ROI-focused paid acquisition (Meta Ads, Google Ads, CRO) and automated lead-to-booking pipelines (Make.com, n8n, WhatsApp API &amp; CRM).">
+    <meta property="og:type" content="website">
+
+    <!-- Google Fonts: Plus Jakarta Sans (Display) + Inter (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                    colors: {
+                        ink: {
+                            950: '#090E1A',
+                            900: '#0F172A',
+                            800: '#1E293B',
+                            600: '#475569',
+                            500: '#64748B',
+                        },
+                        canvas: '#F8F9FB',
+                        accent: {
+                            50: '#EFF6FF',
+                            100: '#DBEAFE',
+                            200: '#BFDBFE',
+                            500: '#2563EB',
+                            600: '#1D4ED8',
+                            700: '#1E40AF',
+                            900: '#172554',
+                        }
+                    },
+                    boxShadow: {
+                        'soft': '0 1px 2px rgba(9, 14, 26, 0.04), 0 8px 24px -8px rgba(9, 14, 26, 0.06)',
+                        'lift': '0 4px 12px rgba(9, 14, 26, 0.06), 0 20px 36px -12px rgba(29, 78, 216, 0.14)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #F8F9FB;
+            color: #0F172A;
+            font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+        }
+
+        h1, h2, h3, h4, .font-display {
+            font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+            letter-spacing: -0.025em;
+        }
+
+        .tabular-nums {
+            font-variant-numeric: tabular-nums;
+        }
+
+        /* Subtle editorial dot pattern for hero backdrop */
+        .hero-grid {
+            background-image: radial-gradient(rgba(15, 23, 42, 0.07) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+
+        /* Frosted navigation */
+        .nav-blur {
+            background: rgba(248, 249, 251, 0.88);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+
+        /* Card lift transition */
+        .card-interactive {
+            transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+                        box-shadow 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+                        border-color 0.25s ease;
+        }
+        .card-interactive:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 4px 12px rgba(9, 14, 26, 0.06), 0 20px 36px -12px rgba(29, 78, 216, 0.12);
+            border-color: #BFDBFE;
+        }
+
+        /* Bilingual display rules (EN default, ID when html[lang="id"]) */
+        .lang-id { display: none; }
+        html[lang="id"] .lang-en { display: none; }
+        html[lang="id"] .lang-id { display: block; }
+        html[lang="id"] span.lang-id { display: inline; }
+        html[lang="id"] ul.lang-id { display: block; }
+        html[lang="id"] div.lang-id.flex-lang { display: flex; }
+
+        /* Scroll reveal animation (progressive enhancement) */
+        .js-reveal .reveal {
+            opacity: 0;
+            transform: translateY(16px);
+            transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+                        transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .js-reveal .reveal.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .js-reveal .reveal {
+                opacity: 1;
+                transform: none;
+                transition: none;
+            }
+            .card-interactive:hover {
+                transform: none;
+            }
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-accent-100 selection:text-accent-900">
+
+    <!-- Sticky Header / Navigation -->
+    <header class="nav-blur fixed top-0 inset-x-0 z-50 border-b border-slate-200/80">
+        <div class="max-w-6xl mx-auto px-5 sm:px-6 h-16 flex items-center justify-between gap-4">
+            <!-- Brand -->
+            <a href="#top" class="flex items-center gap-2.5 group">
+                <span class="w-8 h-8 rounded-lg bg-ink-950 text-white font-display font-extrabold text-sm flex items-center justify-center group-hover:bg-accent-600 transition-colors">
+                    PD
+                </span>
+                <span class="font-display font-extrabold text-base sm:text-lg text-ink-950 tracking-tight">
+                    Prama Danawira<span class="text-accent-600">.</span>
+                </span>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav aria-label="Primary" class="hidden md:flex items-center gap-7 text-sm font-medium text-ink-600">
+                <a href="#expertise" class="hover:text-ink-950 transition-colors">
+                    <span class="lang-en">Expertise</span>
+                    <span class="lang-id">Keahlian</span>
+                </a>
+                <a href="#case-studies" class="hover:text-ink-950 transition-colors">
+                    <span class="lang-en">Case Studies</span>
+                    <span class="lang-id">Studi Kasus</span>
+                </a>
+                <a href="#experience" class="hover:text-ink-950 transition-colors">
+                    <span class="lang-en">Experience</span>
+                    <span class="lang-id">Pengalaman</span>
+                </a>
+                <a href="#contact" class="hover:text-ink-950 transition-colors">
+                    <span class="lang-en">Contact</span>
+                    <span class="lang-id">Kontak</span>
+                </a>
+            </nav>
+
+            <!-- Right Controls -->
+            <div class="flex items-center gap-2.5">
+                <!-- Language Switcher -->
+                <button
+                    id="langToggle"
+                    type="button"
+                    aria-label="Toggle language between English and Indonesian"
+                    class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-50 text-xs font-semibold text-ink-800 transition-colors"
+                >
+                    <i class="ph ph-globe text-sm text-accent-600"></i>
+                    <span id="langLabel">ID</span>
+                </button>
+
+                <!-- Desktop CTA -->
+                <a
+                    href="https://wa.me/6281284942940?text=Hi%20Prama%2C%20I%27d%20like%20to%20discuss%20paid%20ads%20and%20AI%20automation%20for%20my%20business."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="hidden sm:inline-flex items-center gap-1.5 bg-ink-950 hover:bg-accent-600 text-white px-4 py-2 rounded-lg text-sm font-semibold transition-colors shadow-sm"
+                >
+                    <span class="lang-en">Work With Me</span>
+                    <span class="lang-id">Mulai Konsultasi</span>
+                    <i class="ph ph-arrow-up-right text-sm"></i>
+                </a>
+
+                <!-- Mobile Menu Toggle -->
+                <button
+                    id="mobileMenuBtn"
+                    type="button"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="mobileMenu"
+                    class="md:hidden p-2 rounded-lg border border-slate-200 bg-white text-ink-800 hover:bg-slate-50 transition-colors"
+                >
+                    <i id="mobileMenuIcon" class="ph ph-list text-lg"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer -->
+        <div id="mobileMenu" class="hidden md:hidden border-t border-slate-200 bg-white px-5 py-4 space-y-3 shadow-lg">
+            <a href="#expertise" class="mobile-nav-link block py-1.5 text-sm font-semibold text-ink-800 hover:text-accent-600">
+                <span class="lang-en">Expertise &amp; Services</span>
+                <span class="lang-id">Keahlian &amp; Layanan</span>
+            </a>
+            <a href="#case-studies" class="mobile-nav-link block py-1.5 text-sm font-semibold text-ink-800 hover:text-accent-600">
+                <span class="lang-en">Case Studies &amp; Proof</span>
+                <span class="lang-id">Studi Kasus &amp; Portofolio</span>
+            </a>
+            <a href="#experience" class="mobile-nav-link block py-1.5 text-sm font-semibold text-ink-800 hover:text-accent-600">
+                <span class="lang-en">Experience &amp; Track Record</span>
+                <span class="lang-id">Pengalaman &amp; Rekam Jejak</span>
+            </a>
+            <a href="#contact" class="mobile-nav-link block py-1.5 text-sm font-semibold text-ink-800 hover:text-accent-600">
+                <span class="lang-en">Contact</span>
+                <span class="lang-id">Kontak</span>
+            </a>
+            <div class="pt-2 border-t border-slate-100">
+                <a
+                    href="https://wa.me/6281284942940?text=Hi%20Prama%2C%20I%27d%20like%20to%20discuss%20paid%20ads%20and%20AI%20automation%20for%20my%20business."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="w-full inline-flex items-center justify-center gap-2 bg-ink-950 hover:bg-accent-600 text-white px-4 py-2.5 rounded-lg text-sm font-semibold transition-colors"
+                >
+                    <i class="ph ph-whatsapp-logo text-base"></i>
+                    <span class="lang-en">Work With Me on WhatsApp</span>
+                    <span class="lang-id">Diskusi via WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main id="top">
+        <!-- HERO SECTION -->
+        <section class="relative pt-28 pb-16 sm:pt-36 sm:pb-24 px-5 sm:px-6 overflow-hidden">
+            <div class="hero-grid absolute inset-0 pointer-events-none [mask-image:linear-gradient(to_bottom,white_40%,transparent_100%)]"></div>
+
+            <div class="relative max-w-6xl mx-auto">
+                <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                    <!-- Left Copy Column -->
+                    <div class="lg:col-span-7 text-left">
+                        <!-- Status & Role Eyebrow -->
+                        <div class="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-slate-200/90 shadow-sm mb-6">
+                            <span class="relative flex h-2 w-2">
+                                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                                <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+                            </span>
+                            <span class="text-xs font-semibold text-ink-800 tracking-wide">
+                                <span class="lang-en">Performance Marketer &middot; Strategic Media Buyer &middot; AI Automation</span>
+                                <span class="lang-id">Performance Marketer &middot; Strategic Media Buyer &middot; Otomasi AI</span>
+                            </span>
+                        </div>
+
+                        <!-- Main Headline -->
+                        <h1 class="font-display text-4xl sm:text-5xl lg:text-[3.4rem] font-extrabold text-ink-950 leading-[1.08] mb-6">
+                            <span class="lang-en">
+                                Turn Ad Spend Into Booked Revenue—<span class="text-accent-600">Without Manual Bottlenecks.</span>
+                            </span>
+                            <span class="lang-id">
+                                Ubah Anggaran Iklan Jadi Penjualan Terukur—<span class="text-accent-600">Dengan Otomasi AI.</span>
+                            </span>
+                        </h1>
+
+                        <!-- Subheadline -->
+                        <p class="text-base sm:text-lg text-ink-600 leading-relaxed max-w-2xl mb-8">
+                            <span class="lang-en">
+                                I partner with growth-focused businesses to scale profitable <strong class="font-semibold text-ink-900">Meta &amp; Google Ads</strong> and engineer automated <strong class="font-semibold text-ink-900">AI &amp; CRM lead-to-booking workflows</strong>—combining 13+ years of B2B/B2C commercial execution with modern acquisition systems.
+                            </span>
+                            <span class="lang-id">
+                                Saya membantu bisnis menskalakan kampanye <strong class="font-semibold text-ink-900">Meta &amp; Google Ads</strong> secara profitabel dan membangun sistem <strong class="font-semibold text-ink-900">otomasi AI &amp; CRM</strong> dari prospek hingga jadwal konsultasi—didukung 13+ tahun pengalaman komersial B2B &amp; B2C.
+                            </span>
+                        </p>
+
+                        <!-- Two Clear Primary CTA Buttons -->
+                        <div class="flex flex-col sm:flex-row gap-3.5 mb-8">
+                            <a
+                                href="https://wa.me/6281284942940?text=Hi%20Prama%2C%20I%27d%20like%20to%20discuss%20paid%20ads%20and%20AI%20automation%20for%20my%20business."
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="inline-flex items-center justify-center gap-2.5 bg-accent-600 hover:bg-accent-700 text-white px-7 py-3.5 rounded-xl font-semibold text-base transition-all shadow-sm hover:shadow-lift"
+                            >
+                                <i class="ph ph-whatsapp-logo text-xl"></i>
+                                <span class="lang-en">Work With Me</span>
+                                <span class="lang-id">Diskusi Proyek Sekarang</span>
+                            </a>
+
+                            <a
+                                href="#case-studies"
+                                class="inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-50 text-ink-950 border border-slate-300 hover:border-ink-900 px-7 py-3.5 rounded-xl font-semibold text-base transition-all"
+                            >
+                                <span class="lang-en">View Case Studies</span>
+                                <span class="lang-id">Lihat Studi Kasus</span>
+                                <i class="ph ph-arrow-down-right text-lg"></i>
+                            </a>
+                        </div>
+
+                        <!-- Direct Credentials & Utility Links -->
+                        <div class="flex flex-wrap items-center gap-x-6 gap-y-2.5 text-sm text-ink-500 pt-2 border-t border-slate-200/80">
+                            <a href="mailto:prama.danawira@gmail.com" class="inline-flex items-center gap-1.5 hover:text-accent-600 transition-colors font-medium">
+                                <i class="ph ph-envelope-simple text-base"></i>
+                                prama.danawira@gmail.com
+                            </a>
+                            <a href="https://www.linkedin.com/in/pramadanawira/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 hover:text-accent-600 transition-colors font-medium">
+                                <i class="ph ph-linkedin-logo text-base"></i>
+                                LinkedIn
+                            </a>
+                            <a href="images/PramaDanawiraResume.pdf" target="_blank" download class="inline-flex items-center gap-1.5 hover:text-accent-600 transition-colors font-medium">
+                                <i class="ph ph-file-pdf text-base"></i>
+                                <span class="lang-en">Download CV</span>
+                                <span class="lang-id">Unduh CV</span>
+                            </a>
+                            <span class="inline-flex items-center gap-1.5">
+                                <i class="ph ph-map-pin text-base"></i>
+                                South Tangerang, ID &middot; Remote Worldwide
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Right Portrait & Proof Card Column -->
+                    <div class="lg:col-span-5 flex justify-center lg:justify-end">
+                        <div class="w-full max-w-[380px] bg-white rounded-2xl border border-slate-200 p-3 shadow-soft">
+                            <!-- Portrait Frame -->
+                            <div class="relative rounded-xl overflow-hidden bg-slate-200 aspect-[4/4.4]">
+                                <img
+                                    src="images/fotoresume.webp"
+                                    alt="Prama Danawira — Performance Marketer, Strategic Media Buyer & AI Automation Specialist"
+                                    onerror="this.onerror=null; this.src='https://ui-avatars.com/api/?name=Prama+Danawira&background=0F172A&color=fff&size=600';"
+                                    class="w-full h-full object-cover object-top"
+                                >
+                                <div class="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-ink-950/75 via-ink-950/25 to-transparent"></div>
+                                <div class="absolute bottom-3.5 left-3.5 right-3.5 flex items-end justify-between gap-2 text-white">
+                                    <div>
+                                        <p class="font-display font-bold text-sm leading-tight">Prama Danawira</p>
+                                        <p class="text-xs text-slate-200">
+                                            <span class="lang-en">Growth Lead &amp; Automation Architect</span>
+                                            <span class="lang-id">Growth Lead &amp; Arsitek Otomasi</span>
+                                        </p>
+                                    </div>
+                                    <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-white/15 backdrop-blur-md border border-white/20 text-[11px] font-semibold shrink-0">
+                                        SG &middot; ID &middot; Global
+                                    </span>
+                                </div>
+                            </div>
+
+                            <!-- Anchored Proof Metrics Bar (zero image overlap on any screen) -->
+                            <div class="grid grid-cols-2 gap-2.5 mt-3">
+                                <div class="rounded-xl bg-canvas border border-slate-200/80 px-3.5 py-3">
+                                    <div class="flex items-center gap-1.5 text-emerald-600 text-xs font-bold">
+                                        <i class="ph ph-trend-up text-sm"></i>
+                                        <span class="tabular-nums">+1,240%</span>
+                                    </div>
+                                    <p class="text-xs text-ink-600 font-medium mt-0.5">
+                                        <span class="lang-en">Monthly Lead Lift</span>
+                                        <span class="lang-id">Kenaikan Prospek/Bln</span>
+                                    </p>
+                                </div>
+                                <div class="rounded-xl bg-canvas border border-slate-200/80 px-3.5 py-3">
+                                    <div class="flex items-center gap-1.5 text-accent-600 text-xs font-bold">
+                                        <i class="ph ph-calendar-check text-sm"></i>
+                                        <span class="tabular-nums">Up to 41%</span>
+                                    </div>
+                                    <p class="text-xs text-ink-600 font-medium mt-0.5">
+                                        <span class="lang-en">Lead-to-Book Rate</span>
+                                        <span class="lang-id">Konversi Booking</span>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- KEY METRICS / TRACK RECORD BAR -->
+        <section aria-label="Key Performance Metrics" class="border-y border-slate-200 bg-white">
+            <div class="max-w-6xl mx-auto px-5 sm:px-6">
+                <div class="grid grid-cols-2 lg:grid-cols-4 gap-px bg-slate-200/80">
+                    <div class="bg-white py-7 sm:py-9 pr-4 sm:px-6 lg:first:pl-0">
+                        <p class="font-display text-3xl sm:text-4xl font-extrabold text-ink-950 tabular-nums">13+</p>
+                        <p class="text-xs sm:text-sm font-semibold text-ink-900 mt-1.5">
+                            <span class="lang-en">Years Commercial Experience</span>
+                            <span class="lang-id">Tahun Pengalaman Komersial</span>
+                        </p>
+                        <p class="text-xs text-ink-500 mt-0.5">
+                            <span class="lang-en">B2B, B2C, Real Estate &amp; Enterprise</span>
+                            <span class="lang-id">B2B, B2C, Properti &amp; Korporasi</span>
+                        </p>
+                    </div>
+
+                    <div class="bg-white py-7 sm:py-9 pl-4 sm:px-6">
+                        <p class="font-display text-3xl sm:text-4xl font-extrabold text-ink-950 tabular-nums">70+</p>
+                        <p class="text-xs sm:text-sm font-semibold text-ink-900 mt-1.5">
+                            <span class="lang-en">Clients &amp; Accounts Managed</span>
+                            <span class="lang-id">Klien &amp; Akun Ditangani</span>
+                        </p>
+                        <p class="text-xs text-ink-500 mt-0.5">
+                            <span class="lang-en">Incl. Toyota, Bukalapak &amp; Tempo</span>
+                            <span class="lang-id">Termasuk Toyota, Bukalapak &amp; Tempo</span>
+                        </p>
+                    </div>
+
+                    <div class="bg-white py-7 sm:py-9 pr-4 sm:px-6">
+                        <p class="font-display text-3xl sm:text-4xl font-extrabold text-accent-600 tabular-nums">709%</p>
+                        <p class="text-xs sm:text-sm font-semibold text-ink-900 mt-1.5">
+                            <span class="lang-en">Ad Spend Scaled Profitably</span>
+                            <span class="lang-id">Skala Anggaran Iklan</span>
+                        </p>
+                        <p class="text-xs text-ink-500 mt-0.5">
+                            <span class="lang-en">10 &rarr; 134 qualified leads/month</span>
+                            <span class="lang-id">10 &rarr; 134 prospek berkualitas/bln</span>
+                        </p>
+                    </div>
+
+                    <div class="bg-white py-7 sm:py-9 pl-4 sm:px-6">
+                        <p class="font-display text-3xl sm:text-4xl font-extrabold text-emerald-600 tabular-nums">-46.1%</p>
+                        <p class="text-xs sm:text-sm font-semibold text-ink-900 mt-1.5">
+                            <span class="lang-en">Cost Per Lead Reduction</span>
+                            <span class="lang-id">Penurunan Biaya Per Prospek</span>
+                        </p>
+                        <p class="text-xs text-ink-500 mt-0.5">
+                            <span class="lang-en">55.9% reply &amp; up to 41% book rate</span>
+                            <span class="lang-id">55,9% respons &amp; hingga 41% booking</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CORE EXPERTISE / SERVICES -->
+        <section id="expertise" class="py-20 sm:py-24 px-5 sm:px-6">
+            <div class="max-w-6xl mx-auto">
+                <div class="max-w-2xl mb-12 sm:mb-14 reveal">
+                    <p class="text-xs font-bold uppercase tracking-[0.14em] text-accent-600 mb-3">
+                        <span class="lang-en">Core Expertise &amp; Services</span>
+                        <span class="lang-id">Keahlian Inti &amp; Layanan</span>
+                    </p>
+                    <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-ink-950 leading-tight mb-4">
+                        <span class="lang-en">Two Revenue Engines. Built to Work as One System.</span>
+                        <span class="lang-id">Dua Mesin Pertumbuhan. Dirancang Bekerja Sebagai Satu Sistem.</span>
+                    </h2>
+                    <p class="text-ink-600 text-base leading-relaxed">
+                        <span class="lang-en">Most agencies stop at generating clicks or raw leads. I connect high-intent media buying directly to instant AI follow-up and CRM booking workflows so every ad dollar converts efficiently.</span>
+                        <span class="lang-id">Banyak kampanye berhenti di angka klik atau prospek mentah. Saya menghubungkan strategi media buying berintensitas tinggi langsung ke alur tindak lanjut AI &amp; CRM agar setiap rupiah iklan berkonversi optimal.</span>
+                    </p>
+                </div>
+
+                <!-- Two Primary Pillar Cards -->
+                <div class="grid md:grid-cols-2 gap-6 lg:gap-8 mb-8">
+                    <!-- Pillar 1: Paid Social & Search -->
+                    <article class="bg-white rounded-2xl border border-slate-200 p-7 sm:p-8 shadow-soft card-interactive flex flex-col reveal">
+                        <div class="flex items-start justify-between gap-4 mb-6">
+                            <div class="w-12 h-12 rounded-xl bg-accent-50 border border-accent-100 text-accent-600 flex items-center justify-center">
+                                <i class="ph ph-chart-line-up text-2xl"></i>
+                            </div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-accent-700 bg-accent-50 px-3 py-1 rounded-full border border-accent-100">
+                                Pillar 01
+                            </span>
+                        </div>
+
+                        <h3 class="font-display text-xl sm:text-2xl font-bold text-ink-950 mb-3">
+                            <span class="lang-en">Paid Social, Search &amp; CRO</span>
+                            <span class="lang-id">Paid Social, Search &amp; CRO</span>
+                        </h3>
+
+                        <p class="text-sm sm:text-base text-ink-600 leading-relaxed mb-6">
+                            <span class="lang-en">Full-funnel performance media buying built around real sales metrics—cost per qualified lead, booked appointments, and profitable spend scaling.</span>
+                            <span class="lang-id">Strategi media buying full-funnel yang berfokus pada metrik penjualan nyata—biaya per prospek berkualitas, jadwal konsultasi, dan skala anggaran yang menguntungkan.</span>
+                        </p>
+
+                        <ul class="lang-en space-y-3 text-sm text-ink-800 mb-7 flex-grow">
+                            <li class="flex items-start gap-2.5">
+                                <i class="ph ph-check-circle text-accent-600 text-lg shrink-0 mt-0.5"></i>
+                                <span><strong>Meta Ads &amp; Google Ads Architecture:</strong> Scalable CBO/ABO frameworks, Advantage+ campaigns, and high-intent lead generation.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="ph ph-check-circle text-accent-600 text-lg shrink-0 mt-0.5"></i>
+                                <span><strong>Creative Testing &amp; Offer Positioning:</strong> Structured angle, hook, and audience testing to lower CPL and prevent fatigue.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="ph ph-check-circle text-accent-600 text-lg shrink-0 mt-0.5"></i>
+                                <span><strong>Conversion Tracking &amp; Funnel CRO:</strong> Meta Pixel, Conversion API (CAPI) audits, GA4 attribution, and high-converting landing pages.</span>
+                            </li>
+                        </ul>
+
+                        <ul class="lang-id space-y-3 text-sm text-ink-800 mb-7 flex-grow">
+                            <li class="flex items-start gap-2.5">
+                                <i class="ph ph-check-circle text-accent-600 text-lg shrink-0 mt-0.5"></i>
+                                <span><strong>Arsitektur Meta Ads &amp; Google Ads:</strong> Struktur CBO/ABO yang terukur, Advantage+, dan kampanye lead generation berintensitas tinggi.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="ph ph-check-circle text-accent-600 text-lg shrink-0 mt-0.5"></i>
+                                <span><strong>Pengujian Kreatif &amp; Penawaran:</strong> Uji sudut pesan dan audiens secara sistematis untuk menekan CPL dan mencegah kejenuhan iklan.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="ph ph-check-circle text-accent-600 text-lg shrink-0 mt-0.5"></i>
+                                <span><strong>Tracking &amp; Optimasi Konversi (CRO):</strong> Audit Meta Pixel, Conversion API (CAPI), atribusi GA4, dan optimasi landing page.</span>
+                            </li>
+                        </ul>
+
+                        <div class="pt-5 border-t border-slate-100 flex flex-wrap gap-2">
+                            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-ink-800 text-xs font-medium">Meta Ads</span>
+                            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-ink-800 text-xs font-medium">Google Ads</span>
+                            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-ink-800 text-xs font-medium">CBO / ABO Scaling</span>
+                            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-ink-800 text-xs font-medium">CTWA Campaigns</span>
+                            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-ink-800 text-xs font-medium">Meta CAPI &amp; GA4</span>
+                            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-ink-800 text-xs font-medium">Funnel CRO</span>
+                        </div>
+                    </article>
+
+                    <!-- Pillar 2: AI & No-Code Automation -->
+                    <article class="bg-white rounded-2xl border border-slate-200 p-7 sm:p-8 shadow-soft card-interactive flex flex-col reveal">
+                        <div class="flex items-start justify-between gap-4 mb-6">
+                            <div class="w-12 h-12 rounded-xl bg-ink-950 text-white flex items-center justify-center">
+                                <i class="ph ph-flow-arrow text-2xl"></i>
+                            </div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-ink-800 bg-slate-100 px-3 py-1 rounded-full border border-slate-200">
+                                Pillar 02
+                            </span>
+                        </div>
+
+                        <h3 class="font-display text-xl sm:text-2xl font-bold text-ink-950 mb-3">
+                            <span class="lang-en">AI &amp; No-Code Automation</span>
+                            <span class="lang-id">Otomasi AI &amp; No-Code</span>
+                        </h3>
+
+                        <p class="text-sm sm:text-base text-ink-600 leading-relaxed mb-6">
+                            <span class="lang-en">Automated speed-to-lead engines that respond in seconds, qualify prospects 24/7, and route hot leads straight onto your sales calendar.</span>
+                            <span class="lang-id">Mesin speed-to-lead otomatis yang merespons dalam hitungan detik, menyaring prospek 24/7, dan mengarahkan calon pembeli siap beli langsung ke jadwal tim sales Anda.</span>
+                        </p>
+
+                        <ul class="lang-en space-y-3 text-sm text-ink-800 mb-7 flex-grow">
+                            <li class="flex items-start gap-2.5">
+                                <i class="ph ph-check-circle text-accent-600 text-lg shrink-0 mt-0.5"></i>
+                                <span><strong>Workflow Orchestration (Make.com &amp; n8n):</strong> End-to-end automation connecting Meta Lead Ads, landing pages, calendars, and reporting dashboards.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="ph ph-check-circle text-accent-600 text-lg shrink-0 mt-0.5"></i>
+                                <span><strong>AI Chatbots &amp; WhatsApp API (WABA):</strong> Automated conversational agents and 7-day drip sequences that boost reply rates past 55%.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="ph ph-check-circle text-accent-600 text-lg shrink-0 mt-0.5"></i>
+                                <span><strong>CRM &amp; Pipeline Sync:</strong> Clean lead distribution and follow-up tracking across Kommo, Privyr, and Systeme.io with zero lead leakage.</span>
+                            </li>
+                        </ul>
+
+                        <ul class="lang-id space-y-3 text-sm text-ink-800 mb-7 flex-grow">
+                            <li class="flex items-start gap-2.5">
+                                <i class="ph ph-check-circle text-accent-600 text-lg shrink-0 mt-0.5"></i>
+                                <span><strong>Orkestrasi Alur Kerja (Make.com &amp; n8n):</strong> Otomasi menyeluruh dari Meta Lead Ads dan landing page ke kalender serta laporan performa.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="ph ph-check-circle text-accent-600 text-lg shrink-0 mt-0.5"></i>
+                                <span><strong>Chatbot AI &amp; WhatsApp API (WABA):</strong> Asisten percakapan otomatis dan urutan follow-up 7 hari yang meningkatkan tingkat respons di atas 55%.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="ph ph-check-circle text-accent-600 text-lg shrink-0 mt-0.5"></i>
+                                <span><strong>Integrasi CRM &amp; Pipeline:</strong> Distribusi prospek instan ke Kommo, Privyr, dan Systeme.io tanpa prospek yang terlewat.</span>
+                            </li>
+                        </ul>
+
+                        <div class="pt-5 border-t border-slate-100 flex flex-wrap gap-2">
+                            <span class="px-2.5 py-1 rounded-md bg-accent-50 text-accent-700 text-xs font-semibold">Make.com</span>
+                            <span class="px-2.5 py-1 rounded-md bg-accent-50 text-accent-700 text-xs font-semibold">n8n</span>
+                            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-ink-800 text-xs font-medium">WhatsApp API (WABA)</span>
+                            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-ink-800 text-xs font-medium">AI Chatbots</span>
+                            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-ink-800 text-xs font-medium">Kommo &amp; Privyr</span>
+                            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-ink-800 text-xs font-medium">Systeme.io</span>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- 3-Step Acquisition-to-Booking Process Bar -->
+                <div class="bg-ink-950 text-white rounded-2xl p-6 sm:p-8 reveal">
+                    <div class="grid md:grid-cols-3 gap-6 md:gap-8 divide-y md:divide-y-0 md:divide-x divide-white/10">
+                        <div class="pt-0 md:pr-6">
+                            <span class="text-xs font-bold text-accent-200 uppercase tracking-widest">01 &middot; Acquire</span>
+                            <h4 class="font-display font-bold text-base mt-1.5 mb-1">
+                                <span class="lang-en">Capture High-Intent Demand</span>
+                                <span class="lang-id">Tangkap Permintaan Potensial</span>
+                            </h4>
+                            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                                <span class="lang-en">Targeted Meta &amp; Google Ads paired with sharp conversion funnels engineered for buyer intent.</span>
+                                <span class="lang-id">Kampanye Meta &amp; Google Ads tertarget yang dipadukan dengan funnel konversi tinggi.</span>
+                            </p>
+                        </div>
+                        <div class="pt-5 md:pt-0 md:px-6">
+                            <span class="text-xs font-bold text-accent-200 uppercase tracking-widest">02 &middot; Automate</span>
+                            <h4 class="font-display font-bold text-base mt-1.5 mb-1">
+                                <span class="lang-en">Instant AI Triage &amp; Nurturing</span>
+                                <span class="lang-id">Respons &amp; Kualifikasi AI Instan</span>
+                            </h4>
+                            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                                <span class="lang-en">Make.com, n8n, and WhatsApp API engage every inquiry within seconds and run 7-day follow-up sequences.</span>
+                                <span class="lang-id">Make.com, n8n, dan WhatsApp API menyapa setiap prospek dalam hitungan detik dengan follow-up otomatis 7 hari.</span>
+                            </p>
+                        </div>
+                        <div class="pt-5 md:pt-0 md:pl-6">
+                            <span class="text-xs font-bold text-accent-200 uppercase tracking-widest">03 &middot; Convert</span>
+                            <h4 class="font-display font-bold text-base mt-1.5 mb-1">
+                                <span class="lang-en">Booked Appointments &amp; Scale</span>
+                                <span class="lang-id">Jadwal Konsultasi &amp; Skala ROI</span>
+                            </h4>
+                            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                                <span class="lang-en">CRM-synced booking rates and transparent reporting dashboards guide confident budget scaling.</span>
+                                <span class="lang-id">Sinkronisasi CRM dan laporan transparan memastikan peningkatan anggaran berbasis hasil nyata.</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CASE STUDIES & LIVE PROOF OF WORK (ALL 6 PROJECTS) -->
+        <section id="case-studies" class="py-20 sm:py-24 px-5 sm:px-6 bg-white border-y border-slate-200">
+            <div class="max-w-6xl mx-auto">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12 reveal">
+                    <div class="max-w-2xl">
+                        <p class="text-xs font-bold uppercase tracking-[0.14em] text-accent-600 mb-3">
+                            <span class="lang-en">Featured Projects &amp; Case Studies (6)</span>
+                            <span class="lang-id">Proyek Unggulan &amp; Studi Kasus (6)</span>
+                        </p>
+                        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-ink-950 leading-tight">
+                            <span class="lang-en">Verified Campaigns, Revenue Funnels &amp; Live Client Proof.</span>
+                            <span class="lang-id">Kampanye Terbukti, Funnel Pendapatan &amp; Laporan Klien Live.</span>
+                        </h2>
+                    </div>
+                    <a
+                        href="#contact"
+                        class="inline-flex items-center gap-1.5 text-sm font-semibold text-accent-600 hover:text-accent-700 transition-colors shrink-0"
+                    >
+                        <span class="lang-en">Request a Free Funnel Audit</span>
+                        <span class="lang-id">Minta Audit Funnel Gratis</span>
+                        <i class="ph ph-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- 6-Project Case Studies Grid -->
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Project 1: Client Reporting Dashboard -->
+                    <article class="group bg-gradient-to-b from-accent-50/60 to-white rounded-2xl border border-accent-200 p-6 shadow-soft card-interactive flex flex-col reveal">
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <div class="w-11 h-11 rounded-xl bg-accent-600 text-white flex items-center justify-center shrink-0">
+                                <i class="ph ph-chart-bar text-xl"></i>
+                            </div>
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-accent-700 bg-white border border-accent-200 px-2.5 py-1 rounded-full">
+                                Live Client Dashboard
+                            </span>
+                        </div>
+
+                        <h3 class="font-display text-lg font-bold text-ink-950 mb-2 group-hover:text-accent-600 transition-colors">
+                            <span class="lang-en">Singapore Real Estate Meta Ads Reporting</span>
+                            <span class="lang-id">Dashboard Kinerja Meta Ads Properti SG</span>
+                        </h3>
+
+                        <p class="text-sm text-ink-600 leading-relaxed flex-grow mb-5">
+                            <span class="lang-en">Interactive proof-of-work client dashboard tracking real SGD ad spend, weekly lead flow, CRM reply rates, and booked consultations across 4 reporting periods.</span>
+                            <span class="lang-id">Dashboard laporan klien interaktif yang menampilkan anggaran iklan SGD nyata, volume prospek mingguan, tingkat respons CRM, dan jadwal booking selama 4 periode.</span>
+                        </p>
+
+                        <div class="rounded-xl bg-white border border-accent-100 px-3.5 py-2.5 mb-5 flex items-center justify-between gap-2">
+                            <span class="text-xs font-medium text-ink-500">Key Impact</span>
+                            <span class="text-xs font-extrabold text-accent-700 tabular-nums">54.1% Reply &middot; S$45.06 CPL</span>
+                        </div>
+
+                        <a
+                            href="clientdashboard.html"
+                            class="inline-flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-xl bg-ink-950 hover:bg-accent-600 text-white text-sm font-semibold transition-colors"
+                        >
+                            <span class="lang-en">View Case Study</span>
+                            <span class="lang-id">Lihat Studi Kasus</span>
+                            <i class="ph ph-arrow-right"></i>
+                        </a>
+                    </article>
+
+                    <!-- Project 2: Property Developer Weekend Sprint -->
+                    <article class="group bg-canvas hover:bg-white rounded-2xl border border-slate-200 p-6 card-interactive flex flex-col reveal">
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <div class="w-11 h-11 rounded-xl bg-white border border-slate-200 text-accent-600 flex items-center justify-center group-hover:bg-accent-600 group-hover:text-white group-hover:border-accent-600 transition-colors shrink-0">
+                                <i class="ph ph-house-line text-xl"></i>
+                            </div>
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-ink-600 bg-white border border-slate-200 px-2.5 py-1 rounded-full">
+                                Click-to-WhatsApp Ads
+                            </span>
+                        </div>
+
+                        <h3 class="font-display text-lg font-bold text-ink-950 mb-2 group-hover:text-accent-600 transition-colors">
+                            <span class="lang-en">Property Developer Weekend Sprint</span>
+                            <span class="lang-id">Sprint Meta Ads Developer Properti</span>
+                        </h3>
+
+                        <p class="text-sm text-ink-600 leading-relaxed flex-grow mb-5">
+                            <span class="lang-en">6-day weekend-only Meta Ads campaign that turned $165.20 ad spend into 267 high-intent WhatsApp leads, 5 site visits, and 1 closed $80,000 unit.</span>
+                            <span class="lang-id">Kampanye Meta Ads 6 hari khusus akhir pekan yang mengubah anggaran $165,20 menjadi 267 prospek WhatsApp, 5 survei lokasi, dan 1 penjualan unit senilai $80.000.</span>
+                        </p>
+
+                        <div class="rounded-xl bg-white border border-slate-200/90 px-3.5 py-2.5 mb-5 flex items-center justify-between gap-2">
+                            <span class="text-xs font-medium text-ink-500">Key Impact</span>
+                            <span class="text-xs font-extrabold text-emerald-700 tabular-nums">48,425% ROAS &middot; $0.62 CPL</span>
+                        </div>
+
+                        <a
+                            href="property-developer-leads.html"
+                            class="inline-flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-xl bg-white hover:bg-ink-950 text-ink-950 hover:text-white border border-slate-300 hover:border-ink-950 text-sm font-semibold transition-colors"
+                        >
+                            <span class="lang-en">View Case Study</span>
+                            <span class="lang-id">Lihat Studi Kasus</span>
+                            <i class="ph ph-arrow-right"></i>
+                        </a>
+                    </article>
+
+                    <!-- Project 3: Property Agent Recruitment -->
+                    <article class="group bg-canvas hover:bg-white rounded-2xl border border-slate-200 p-6 card-interactive flex flex-col reveal">
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <div class="w-11 h-11 rounded-xl bg-white border border-slate-200 text-accent-600 flex items-center justify-center group-hover:bg-accent-600 group-hover:text-white group-hover:border-accent-600 transition-colors shrink-0">
+                                <i class="ph ph-buildings text-xl"></i>
+                            </div>
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-ink-600 bg-white border border-slate-200 px-2.5 py-1 rounded-full">
+                                Recruitment Funnel
+                            </span>
+                        </div>
+
+                        <h3 class="font-display text-lg font-bold text-ink-950 mb-2 group-hover:text-accent-600 transition-colors">
+                            <span class="lang-en">Property Agent Recruitment Sprint</span>
+                            <span class="lang-id">Rekrutmen Agen Properti via Meta Ads</span>
+                        </h3>
+
+                        <p class="text-sm text-ink-600 leading-relaxed flex-grow mb-5">
+                            <span class="lang-en">Meta Ads + webinar registration and WhatsApp onboarding flow that generated 199 leads, 160 WhatsApp joins (80.4%), and 20+ signed agents on $67 spend.</span>
+                            <span class="lang-id">Alur Meta Ads, webinar, dan onboarding WhatsApp yang menghasilkan 199 formulir, 160 peserta grup WA (80,4%), dan 20+ agen resmi dengan anggaran $67.</span>
+                        </p>
+
+                        <div class="rounded-xl bg-white border border-slate-200/90 px-3.5 py-2.5 mb-5 flex items-center justify-between gap-2">
+                            <span class="text-xs font-medium text-ink-500">Key Impact</span>
+                            <span class="text-xs font-extrabold text-emerald-700 tabular-nums">20+ Agents &middot; $3.30 CPA</span>
+                        </div>
+
+                        <a
+                            href="property-agent-recruitment.html"
+                            class="inline-flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-xl bg-white hover:bg-ink-950 text-ink-950 hover:text-white border border-slate-300 hover:border-ink-950 text-sm font-semibold transition-colors"
+                        >
+                            <span class="lang-en">View Case Study</span>
+                            <span class="lang-id">Lihat Studi Kasus</span>
+                            <i class="ph ph-arrow-right"></i>
+                        </a>
+                    </article>
+
+                    <!-- Project 4: Umrah Agent Recruitment -->
+                    <article class="group bg-canvas hover:bg-white rounded-2xl border border-slate-200 p-6 card-interactive flex flex-col reveal">
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <div class="w-11 h-11 rounded-xl bg-white border border-slate-200 text-accent-600 flex items-center justify-center group-hover:bg-accent-600 group-hover:text-white group-hover:border-accent-600 transition-colors shrink-0">
+                                <i class="ph ph-airplane-tilt text-xl"></i>
+                            </div>
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-ink-600 bg-white border border-slate-200 px-2.5 py-1 rounded-full">
+                                Travel Funnel
+                            </span>
+                        </div>
+
+                        <h3 class="font-display text-lg font-bold text-ink-950 mb-2 group-hover:text-accent-600 transition-colors">
+                            <span class="lang-en">Umrah Agent Acquisition Funnel</span>
+                            <span class="lang-id">Funnel Akuisisi Agen Travel Umrah</span>
+                        </h3>
+
+                        <p class="text-sm text-ink-600 leading-relaxed flex-grow mb-5">
+                            <span class="lang-en">Nationwide 5-stage Meta Ads &amp; WhatsApp onboarding system generating 389+ leads at $0.17 CPL (48% under target) and 54 trained registrants across Indonesia.</span>
+                            <span class="lang-id">Sistem Meta Ads &amp; onboarding WhatsApp 5 tahap yang menghasilkan 389+ prospek di CPL $0,17 (48% di bawah target) dan 54 pendaftar terkualifikasi.</span>
+                        </p>
+
+                        <div class="rounded-xl bg-white border border-slate-200/90 px-3.5 py-2.5 mb-5 flex items-center justify-between gap-2">
+                            <span class="text-xs font-medium text-ink-500">Key Impact</span>
+                            <span class="text-xs font-extrabold text-emerald-700 tabular-nums">389+ Leads &middot; $0.17 CPL</span>
+                        </div>
+
+                        <a
+                            href="umrah-agent-recruitment.html"
+                            class="inline-flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-xl bg-white hover:bg-ink-950 text-ink-950 hover:text-white border border-slate-300 hover:border-ink-950 text-sm font-semibold transition-colors"
+                        >
+                            <span class="lang-en">View Case Study</span>
+                            <span class="lang-id">Lihat Studi Kasus</span>
+                            <i class="ph ph-arrow-right"></i>
+                        </a>
+                    </article>
+
+                    <!-- Project 5: Luxury Property Marketing -->
+                    <article class="group bg-canvas hover:bg-white rounded-2xl border border-slate-200 p-6 card-interactive flex flex-col reveal">
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <div class="w-11 h-11 rounded-xl bg-white border border-slate-200 text-accent-600 flex items-center justify-center group-hover:bg-accent-600 group-hover:text-white group-hover:border-accent-600 transition-colors shrink-0">
+                                <i class="ph ph-sketch-logo text-xl"></i>
+                            </div>
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-ink-600 bg-white border border-slate-200 px-2.5 py-1 rounded-full">
+                                High-Ticket CRO
+                            </span>
+                        </div>
+
+                        <h3 class="font-display text-lg font-bold text-ink-950 mb-2 group-hover:text-accent-600 transition-colors">
+                            <span class="lang-en">Luxury Property Lead Generation</span>
+                            <span class="lang-id">Lead Generation Properti Mewah ($933K)</span>
+                        </h3>
+
+                        <p class="text-sm text-ink-600 leading-relaxed flex-grow mb-5">
+                            <span class="lang-en">Built an affluent-buyer Meta Ads + lead-magnet funnel from scratch for a ~$933K (14B IDR) luxury estate—delivering 123 qualified leads at 4.99% CTR.</span>
+                            <span class="lang-id">Membangun funnel Meta Ads dan lead magnet dari nol untuk properti mewah Rp 14 Miliar (~$933K)—menghasilkan 123 prospek berkualitas dengan CTR 4,99%.</span>
+                        </p>
+
+                        <div class="rounded-xl bg-white border border-slate-200/90 px-3.5 py-2.5 mb-5 flex items-center justify-between gap-2">
+                            <span class="text-xs font-medium text-ink-500">Key Impact</span>
+                            <span class="text-xs font-extrabold text-accent-700 tabular-nums">123 Leads &middot; $1.67 CPL</span>
+                        </div>
+
+                        <a
+                            href="luxury-property-marketing.html"
+                            class="inline-flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-xl bg-white hover:bg-ink-950 text-ink-950 hover:text-white border border-slate-300 hover:border-ink-950 text-sm font-semibold transition-colors"
+                        >
+                            <span class="lang-en">View Case Study</span>
+                            <span class="lang-id">Lihat Studi Kasus</span>
+                            <i class="ph ph-arrow-right"></i>
+                        </a>
+                    </article>
+
+                    <!-- Project 6: Social Listening & Media Intelligence -->
+                    <article class="group bg-canvas hover:bg-white rounded-2xl border border-slate-200 p-6 card-interactive flex flex-col reveal">
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <div class="w-11 h-11 rounded-xl bg-white border border-slate-200 text-accent-600 flex items-center justify-center group-hover:bg-accent-600 group-hover:text-white group-hover:border-accent-600 transition-colors shrink-0">
+                                <i class="ph ph-broadcast text-xl"></i>
+                            </div>
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-ink-600 bg-white border border-slate-200 px-2.5 py-1 rounded-full">
+                                Market Intelligence
+                            </span>
+                        </div>
+
+                        <h3 class="font-display text-lg font-bold text-ink-950 mb-2 group-hover:text-accent-600 transition-colors">
+                            <span class="lang-en">Kpop4planet Social Listening Audit</span>
+                            <span class="lang-id">Analisis Social Listening Kpop4planet</span>
+                        </h3>
+
+                        <p class="text-sm text-ink-600 leading-relaxed flex-grow mb-5">
+                            <span class="lang-en">16-day audience sentiment, voice-share, and channel intelligence audit uncovering a 100x+ earned media multiplier (281K news reach) and TikTok expansion roadmap.</span>
+                            <span class="lang-id">Audit sentimen audiens, share of voice, dan kanal selama 16 hari yang mengungkap efek pengali earned media 100x+ (281K jangkauan berita) serta peta jalan pertumbuhan.</span>
+                        </p>
+
+                        <div class="rounded-xl bg-white border border-slate-200/90 px-3.5 py-2.5 mb-5 flex items-center justify-between gap-2">
+                            <span class="text-xs font-medium text-ink-500">Key Impact</span>
+                            <span class="text-xs font-extrabold text-emerald-700 tabular-nums">281K Reach &middot; 100% Positive</span>
+                        </div>
+
+                        <a
+                            href="social-listening-analytics.html"
+                            class="inline-flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-xl bg-white hover:bg-ink-950 text-ink-950 hover:text-white border border-slate-300 hover:border-ink-950 text-sm font-semibold transition-colors"
+                        >
+                            <span class="lang-en">View Case Study</span>
+                            <span class="lang-id">Lihat Studi Kasus</span>
+                            <i class="ph ph-arrow-right"></i>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE & TRACK RECORD -->
+        <section id="experience" class="py-20 sm:py-24 px-5 sm:px-6">
+            <div class="max-w-5xl mx-auto">
+                <div class="max-w-2xl mb-12 sm:mb-14 reveal">
+                    <p class="text-xs font-bold uppercase tracking-[0.14em] text-accent-600 mb-3">
+                        <span class="lang-en">Career Track Record</span>
+                        <span class="lang-id">Rekam Jejak Karier</span>
+                    </p>
+                    <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-ink-950 leading-tight mb-4">
+                        <span class="lang-en">13+ Years Driving Revenue Across Paid Media, B2B Sales &amp; Growth.</span>
+                        <span class="lang-id">13+ Tahun Mendorong Pertumbuhan di Paid Media, B2B &amp; Pemasaran.</span>
+                    </h2>
+                    <p class="text-ink-600 text-base">
+                        <span class="lang-en">Commercial discipline learned in corporate banking and B2B enterprise sales—now applied directly to performance media buying and automated lead pipelines.</span>
+                        <span class="lang-id">Disiplin komersial dari perbankan korporasi dan penjualan B2B—kini diterapkan langsung pada strategi iklan berbayar dan sistem otomasi prospek.</span>
+                    </p>
+                </div>
+
+                <!-- Clean Vertical Experience Cards -->
+                <div class="space-y-5">
+                    <!-- Role 1: Lumi Advertising -->
+                    <article class="bg-white rounded-2xl border border-accent-200 p-6 sm:p-8 shadow-soft relative overflow-hidden reveal">
+                        <div class="absolute left-0 top-0 bottom-0 w-1 bg-accent-600"></div>
+                        <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-3 mb-5">
+                            <div>
+                                <div class="inline-flex items-center gap-2 text-xs font-bold text-accent-700 mb-1">
+                                    <span>Lumi Advertising</span>
+                                    <span class="text-slate-300">&bull;</span>
+                                    <span>Singapore (Remote)</span>
+                                </div>
+                                <h3 class="font-display text-xl font-bold text-ink-950">
+                                    Performance Marketing &amp; Automation Specialist (Growth Lead)
+                                </h3>
+                            </div>
+                            <span class="self-start inline-flex items-center px-3 py-1 rounded-full bg-accent-50 border border-accent-100 text-accent-700 text-xs font-bold whitespace-nowrap">
+                                May 2026 &ndash; Present
+                            </span>
+                        </div>
+
+                        <!-- Impact Highlights Row -->
+                        <div class="flex flex-wrap gap-2 mb-5">
+                            <span class="px-2.5 py-1 rounded-md bg-emerald-50 border border-emerald-200/70 text-emerald-700 text-xs font-bold tabular-nums">+709% Spend Scaled</span>
+                            <span class="px-2.5 py-1 rounded-md bg-emerald-50 border border-emerald-200/70 text-emerald-700 text-xs font-bold tabular-nums">+1,240% Leads/Mo</span>
+                            <span class="px-2.5 py-1 rounded-md bg-accent-50 border border-accent-100 text-accent-700 text-xs font-bold tabular-nums">-46.1% CPL</span>
+                            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-ink-800 text-xs font-semibold tabular-nums">55.9% Response &middot; Up to 41% Book Rate</span>
+                        </div>
+
+                        <ul class="lang-en space-y-2.5 text-sm text-ink-600 leading-relaxed">
+                            <li class="flex items-start gap-2.5">
+                                <span class="w-1.5 h-1.5 rounded-full bg-accent-600 mt-2 shrink-0"></span>
+                                <span>Managed <strong class="text-ink-900">$11.75K+ in Meta ad spend</strong> across 3 Singapore real estate accounts, scaling monthly spend by <strong class="text-ink-900">709%</strong> and expanding volume from 10 to <strong class="text-ink-900">134 leads/month</strong>.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="w-1.5 h-1.5 rounded-full bg-accent-600 mt-2 shrink-0"></span>
+                                <span>Generated <strong class="text-ink-900">220 high-intent leads</strong> while cutting Cost Per Lead (CPL) by <strong class="text-ink-900">46.1%</strong> and restoring account health status to <strong class="text-ink-900">100% Green</strong>.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="w-1.5 h-1.5 rounded-full bg-accent-600 mt-2 shrink-0"></span>
+                                <span>Architected dual-channel nurturing systems with <strong class="text-ink-900">Systeme.io</strong> and 7-day automated WhatsApp workflows (<strong class="text-ink-900">Make.com, WABA, Kommo, Privyr</strong>), driving a 55.9% response rate and up to 41% Lead-to-Booked Appointment conversion.</span>
+                            </li>
+                        </ul>
+
+                        <ul class="lang-id space-y-2.5 text-sm text-ink-600 leading-relaxed">
+                            <li class="flex items-start gap-2.5">
+                                <span class="w-1.5 h-1.5 rounded-full bg-accent-600 mt-2 shrink-0"></span>
+                                <span>Mengelola <strong class="text-ink-900">$11.75K+ anggaran Meta Ads</strong> untuk 3 akun properti Singapura, meningkatkan skala belanja iklan sebesar <strong class="text-ink-900">709%</strong> dan volume prospek dari 10 menjadi <strong class="text-ink-900">134 leads/bulan</strong>.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="w-1.5 h-1.5 rounded-full bg-accent-600 mt-2 shrink-0"></span>
+                                <span>Menghasilkan <strong class="text-ink-900">220 prospek berintensitas tinggi</strong>, memangkas CPL sebesar <strong class="text-ink-900">46,1%</strong>, dan memulihkan kesehatan akun ke status <strong class="text-ink-900">100% Hijau</strong>.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="w-1.5 h-1.5 rounded-full bg-accent-600 mt-2 shrink-0"></span>
+                                <span>Merancang sistem nurturing dua kanal dengan <strong class="text-ink-900">Systeme.io</strong> dan alur kerja WhatsApp otomatis 7 hari (<strong class="text-ink-900">Make.com, WABA, Kommo, Privyr</strong>), mencapai tingkat respons 55,9% dan konversi booking hingga 41%.</span>
+                            </li>
+                        </ul>
+                    </article>
+
+                    <!-- Role 2: Self-Employed Consultant -->
+                    <article class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-soft reveal">
+                        <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-3 mb-4">
+                            <div>
+                                <div class="inline-flex items-center gap-2 text-xs font-bold text-ink-500 mb-1">
+                                    <span>Self-Employed</span>
+                                    <span class="text-slate-300">&bull;</span>
+                                    <span>Global (Remote)</span>
+                                </div>
+                                <h3 class="font-display text-xl font-bold text-ink-950">
+                                    Performance Marketing &amp; Growth Consultant
+                                </h3>
+                            </div>
+                            <span class="self-start inline-flex items-center px-3 py-1 rounded-full bg-slate-100 text-ink-600 text-xs font-semibold whitespace-nowrap">
+                                Jul 2024 &ndash; Present
+                            </span>
+                        </div>
+
+                        <ul class="lang-en space-y-2.5 text-sm text-ink-600 leading-relaxed">
+                            <li class="flex items-start gap-2.5">
+                                <span class="w-1.5 h-1.5 rounded-full bg-slate-400 mt-2 shrink-0"></span>
+                                <span>Architected and managed conversion-focused <strong class="text-ink-900">Meta Ads &amp; Google Ads</strong> campaigns (CBO/ABO scaling, broad targeting, creative testing) across <strong class="text-ink-900">Real Estate (ID), Travel (ID), and Wellness (Germany/SG)</strong>.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="w-1.5 h-1.5 rounded-full bg-slate-400 mt-2 shrink-0"></span>
+                                <span>Executed <strong class="text-ink-900">Meta Pixel &amp; Conversion API (CAPI)</strong> audits, frequency diagnostics, and landing page CRO to protect budget efficiency and improve qualified lead rates.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="w-1.5 h-1.5 rounded-full bg-slate-400 mt-2 shrink-0"></span>
+                                <span>Connected Meta Lead Ads directly to <strong class="text-ink-900">CRM pipelines &amp; no-code automations</strong> (Make.com, n8n, Kommo, GA4) to eliminate response delays and lift appointment bookings.</span>
+                            </li>
+                        </ul>
+
+                        <ul class="lang-id space-y-2.5 text-sm text-ink-600 leading-relaxed">
+                            <li class="flex items-start gap-2.5">
+                                <span class="w-1.5 h-1.5 rounded-full bg-slate-400 mt-2 shrink-0"></span>
+                                <span>Merancang dan mengelola kampanye <strong class="text-ink-900">Meta Ads &amp; Google Ads</strong> berfokus konversi di sektor <strong class="text-ink-900">Properti (ID), Travel (ID), dan Wellness (Jerman/SG)</strong>.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="w-1.5 h-1.5 rounded-full bg-slate-400 mt-2 shrink-0"></span>
+                                <span>Menjalankan audit <strong class="text-ink-900">Meta Pixel &amp; Conversion API (CAPI)</strong>, diagnostik frekuensi iklan, serta optimasi CRO untuk menjaga efisiensi anggaran.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="w-1.5 h-1.5 rounded-full bg-slate-400 mt-2 shrink-0"></span>
+                                <span>Menghubungkan Meta Lead Ads ke <strong class="text-ink-900">CRM &amp; otomasi no-code</strong> (Make.com, n8n, Kommo, GA4) guna mempercepat distribusi prospek dan meningkatkan booking.</span>
+                            </li>
+                        </ul>
+                    </article>
+
+                    <!-- Role 3: Contentro dot com -->
+                    <article class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-soft reveal">
+                        <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-3 mb-4">
+                            <div>
+                                <div class="inline-flex items-center gap-2 text-xs font-bold text-ink-500 mb-1">
+                                    <span>Contentro dot com</span>
+                                    <span class="text-slate-300">&bull;</span>
+                                    <span>Jakarta</span>
+                                </div>
+                                <h3 class="font-display text-xl font-bold text-ink-950">
+                                    Project Marketing Manager
+                                </h3>
+                            </div>
+                            <span class="self-start inline-flex items-center px-3 py-1 rounded-full bg-slate-100 text-ink-600 text-xs font-semibold whitespace-nowrap">
+                                Nov 2018 &ndash; Jul 2024
+                            </span>
+                        </div>
+
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2.5 py-1 rounded-md bg-emerald-50 border border-emerald-200/70 text-emerald-700 text-xs font-bold tabular-nums">+15% Company Revenue</span>
+                            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-ink-800 text-xs font-semibold">70+ B2B/B2C Clients</span>
+                            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-ink-800 text-xs font-semibold">200+ Media Campaigns/Yr</span>
+                        </div>
+
+                        <ul class="lang-en space-y-2.5 text-sm text-ink-600 leading-relaxed">
+                            <li class="flex items-start gap-2.5">
+                                <span class="w-1.5 h-1.5 rounded-full bg-slate-400 mt-2 shrink-0"></span>
+                                <span>Built and launched a new <strong class="text-ink-900">Lead Generation Campaign</strong> service line that directly generated <strong class="text-ink-900">+15% additional company revenue</strong>.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="w-1.5 h-1.5 rounded-full bg-slate-400 mt-2 shrink-0"></span>
+                                <span>Directed acquisition and media strategy for <strong class="text-ink-900">70+ clients</strong> across B2B and B2C sectors, including <strong class="text-ink-900">Toyota, Bukalapak, and Tempo Media Group</strong>.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="w-1.5 h-1.5 rounded-full bg-slate-400 mt-2 shrink-0"></span>
+                                <span>Led <strong class="text-ink-900">200+ media releases annually</strong> across 280+ outlets, contributing to 4,000+ published articles per year.</span>
+                            </li>
+                        </ul>
+
+                        <ul class="lang-id space-y-2.5 text-sm text-ink-600 leading-relaxed">
+                            <li class="flex items-start gap-2.5">
+                                <span class="w-1.5 h-1.5 rounded-full bg-slate-400 mt-2 shrink-0"></span>
+                                <span>Merancang dan meluncurkan produk baru <strong class="text-ink-900">Lead Generation Campaign</strong> yang mendorong kenaikan pendapatan perusahaan sebesar <strong class="text-ink-900">+15%</strong>.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="w-1.5 h-1.5 rounded-full bg-slate-400 mt-2 shrink-0"></span>
+                                <span>Menangani strategi pemasaran untuk <strong class="text-ink-900">70+ klien B2B/B2C</strong> termasuk <strong class="text-ink-900">Toyota, Bukalapak, dan Tempo Media Group</strong>.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="w-1.5 h-1.5 rounded-full bg-slate-400 mt-2 shrink-0"></span>
+                                <span>Memimpin <strong class="text-ink-900">200+ kampanye rilis media per tahun</strong> di 280+ outlet media dengan kontribusi lebih dari 4.000 artikel terbit setiap tahun.</span>
+                            </li>
+                        </ul>
+                    </article>
+
+                    <!-- Role 4 & Commercial Banking Foundation (Compact 2-Col Grid) -->
+                    <div class="grid md:grid-cols-2 gap-5 reveal">
+                        <!-- Rumah.com -->
+                        <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-soft flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between gap-2 mb-3">
+                                    <span class="text-xs font-bold text-ink-500">PT AllProperty Media (Rumah.com)</span>
+                                    <span class="text-xs font-semibold text-ink-500">2017 &ndash; 2018</span>
+                                </div>
+                                <h3 class="font-display text-lg font-bold text-ink-950 mb-3">B2B Account Manager</h3>
+                                <div class="mb-3">
+                                    <span class="px-2.5 py-1 rounded-md bg-emerald-50 border border-emerald-200/70 text-emerald-700 text-xs font-bold tabular-nums">146% Sales Quota</span>
+                                </div>
+                                <p class="text-sm text-ink-600 leading-relaxed">
+                                    <span class="lang-en">Consistently exceeded quarterly revenue targets (146% in H2 2018, 139% in Q2 2017, 130% in Q1 2018) by using social media monitoring to prospect high-value property clients.</span>
+                                    <span class="lang-id">Melampaui target penjualan kuartalan secara konsisten (146% H2 2018, 139% Q2 2017, 130% Q1 2018) melalui pemantauan media sosial untuk akuisisi klien properti bernilai tinggi.</span>
+                                </p>
+                            </div>
+                        </article>
+
+                        <!-- Corporate Banking -->
+                        <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-soft flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between gap-2 mb-3">
+                                    <span class="text-xs font-bold text-ink-500">
+                                        <span class="lang-en">Commercial Banking Foundation</span>
+                                        <span class="lang-id">Fondasi Perbankan Korporasi</span>
+                                    </span>
+                                    <span class="text-xs font-semibold text-ink-500">2011 &ndash; 2017</span>
+                                </div>
+                                <h3 class="font-display text-lg font-bold text-ink-950 mb-3">Relationship Manager (SME &amp; Commercial)</h3>
+                                <div class="space-y-2.5 text-sm text-ink-600">
+                                    <p>
+                                        <strong class="text-ink-900">PT Bank Permata, Tbk</strong> (2015&ndash;2017): Secured IDR 32B commercial portfolio (80% of IDR 40B target).
+                                    </p>
+                                    <p>
+                                        <strong class="text-ink-900">PT Bank Mega, Tbk</strong> (2011&ndash;2015): Managed credit facilities up to IDR 50B; hit 100% of 2015 target (IDR 35B).
+                                    </p>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Education & Marketing Credentials (Compact Bar) -->
+                <div class="mt-10 pt-10 border-t border-slate-200 grid md:grid-cols-2 gap-8 reveal">
+                    <!-- Education -->
+                    <div>
+                        <h3 class="font-display text-base font-bold text-ink-950 uppercase tracking-wider mb-4 flex items-center gap-2">
+                            <i class="ph ph-graduation-cap text-accent-600 text-lg"></i>
+                            <span class="lang-en">Education</span>
+                            <span class="lang-id">Pendidikan</span>
+                        </h3>
+                        <div class="space-y-3">
+                            <div class="bg-white rounded-xl border border-slate-200 px-4 py-3.5">
+                                <p class="font-semibold text-sm text-ink-950">University of Indonesia</p>
+                                <p class="text-xs text-accent-700 font-medium mt-0.5">
+                                    <span class="lang-en">Bachelor of Economics, Marketing Management &middot; 2007&ndash;2010 (GPA 3.32)</span>
+                                    <span class="lang-id">S1 Manajemen Pemasaran Ekonomi &middot; 2007&ndash;2010 (IPK 3.32)</span>
+                                </p>
+                            </div>
+                            <div class="bg-white rounded-xl border border-slate-200 px-4 py-3.5">
+                                <p class="font-semibold text-sm text-ink-950">University of Indonesia</p>
+                                <p class="text-xs text-ink-500 font-medium mt-0.5">
+                                    <span class="lang-en">Diploma of Economics, Accounting &middot; 2003&ndash;2007</span>
+                                    <span class="lang-id">D3 Akuntansi Ekonomi &middot; 2003&ndash;2007</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Relevant Credentials -->
+                    <div>
+                        <h3 class="font-display text-base font-bold text-ink-950 uppercase tracking-wider mb-4 flex items-center gap-2">
+                            <i class="ph ph-seal-check text-accent-600 text-lg"></i>
+                            <span class="lang-en">Certifications</span>
+                            <span class="lang-id">Sertifikasi</span>
+                        </h3>
+                        <div class="space-y-3">
+                            <div class="bg-white rounded-xl border border-slate-200 px-4 py-3.5 flex items-center justify-between gap-3">
+                                <div>
+                                    <p class="font-semibold text-sm text-ink-950">Google Analytics Certification</p>
+                                    <p class="text-xs text-ink-500 mt-0.5">Google Skillshop</p>
+                                </div>
+                                <span class="text-xs font-semibold text-accent-700 bg-accent-50 px-2.5 py-1 rounded-md">2025</span>
+                            </div>
+                            <div class="bg-white rounded-xl border border-slate-200 px-4 py-3.5 flex items-center justify-between gap-3">
+                                <div>
+                                    <p class="font-semibold text-sm text-ink-950">Digital Marketing &amp; Social Media</p>
+                                    <p class="text-xs text-ink-500 mt-0.5">PropertyGuru</p>
+                                </div>
+                                <span class="text-xs font-semibold text-ink-600 bg-slate-100 px-2.5 py-1 rounded-md">2017</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CLOSING CTA / CONTACT SECTION -->
+        <section id="contact" class="py-16 sm:py-24 px-5 sm:px-6">
+            <div class="max-w-5xl mx-auto">
+                <div class="bg-ink-950 text-white rounded-3xl p-8 sm:p-12 lg:p-16 relative overflow-hidden shadow-xl reveal">
+                    <!-- Subtle ambient accent glow -->
+                    <div class="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-accent-600/20 blur-3xl pointer-events-none"></div>
+                    <div class="absolute -bottom-24 -left-24 w-72 h-72 rounded-full bg-accent-500/10 blur-3xl pointer-events-none"></div>
+
+                    <div class="relative max-w-2xl mx-auto text-center">
+                        <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/10 border border-white/15 text-xs font-semibold text-accent-200 mb-6">
+                            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                            <span class="lang-en">Open for Retainers, Audits &amp; Strategic Roles</span>
+                            <span class="lang-id">Tersedia untuk Retainer, Audit &amp; Kolaborasi Strategis</span>
+                        </span>
+
+                        <h2 class="font-display text-3xl sm:text-4xl lg:text-[2.6rem] font-extrabold leading-tight mb-5">
+                            <span class="lang-en">Ready to Lower Your CPL and Automate Your Lead Pipeline?</span>
+                            <span class="lang-id">Siap Menekan CPL dan Mengotomatisasi Alur Prospek Anda?</span>
+                        </h2>
+
+                        <p class="text-slate-300 text-base sm:text-lg leading-relaxed mb-9">
+                            <span class="lang-en">Tell me about your current ad spend, lead flow, or bottleneck. Let's map out a practical paid acquisition and AI automation plan built for measurable ROI.</span>
+                            <span class="lang-id">Ceritakan target iklan, alur prospek, atau kendala konversi Anda saat ini. Mari rancang strategi media buying dan otomasi AI yang fokus pada ROI nyata.</span>
+                        </p>
+
+                        <!-- Primary Contact Actions -->
+                        <div class="flex flex-col sm:flex-row justify-center gap-3.5 mb-8">
+                            <a
+                                href="https://wa.me/6281284942940?text=Hi%20Prama%2C%20I%27d%20like%20to%20discuss%20paid%20ads%20and%20AI%20automation%20for%20my%20business."
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="inline-flex items-center justify-center gap-2.5 bg-accent-600 hover:bg-accent-500 text-white px-7 py-3.5 rounded-xl font-semibold text-base transition-colors shadow-lg"
+                            >
+                                <i class="ph ph-whatsapp-logo text-xl"></i>
+                                <span class="lang-en">Message on WhatsApp</span>
+                                <span class="lang-id">Chat via WhatsApp</span>
+                            </a>
+
+                            <a
+                                href="mailto:prama.danawira@gmail.com"
+                                class="inline-flex items-center justify-center gap-2.5 bg-white text-ink-950 hover:bg-slate-100 px-7 py-3.5 rounded-xl font-semibold text-base transition-colors"
+                            >
+                                <i class="ph ph-envelope-simple text-xl"></i>
+                                <span>prama.danawira@gmail.com</span>
+                            </a>
+                        </div>
+
+                        <!-- Secondary Contact & Asset Links -->
+                        <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2.5 text-sm text-slate-300 pt-6 border-t border-white/10">
+                            <a href="tel:+6281284942940" class="inline-flex items-center gap-1.5 hover:text-white transition-colors">
+                                <i class="ph ph-phone text-base text-accent-200"></i>
+                                +62 812-8494-2940
+                            </a>
+                            <a href="https://www.linkedin.com/in/pramadanawira/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 hover:text-white transition-colors">
+                                <i class="ph ph-linkedin-logo text-base text-accent-200"></i>
+                                LinkedIn
+                            </a>
+                            <a href="images/PramaDanawiraResume.pdf" target="_blank" download class="inline-flex items-center gap-1.5 hover:text-white transition-colors">
+                                <i class="ph ph-download-simple text-base text-accent-200"></i>
+                                <span class="lang-en">Download CV (PDF)</span>
+                                <span class="lang-id">Unduh CV (PDF)</span>
+                            </a>
+                            <a href="card.html" class="inline-flex items-center gap-1.5 hover:text-white transition-colors">
+                                <i class="ph ph-identification-card text-base text-accent-200"></i>
+                                <span class="lang-en">Digital Card</span>
+                                <span class="lang-id">Kartu Bisnis Digital</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-200 bg-white py-8 px-5 sm:px-6">
+        <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-ink-500">
+            <p>&copy; 2026 Prama Danawira. Performance Marketer, Strategic Media Buyer &amp; AI Automation Specialist.</p>
+            <div class="flex items-center gap-5">
+                <a href="#top" class="hover:text-ink-950 transition-colors">Back to top &uarr;</a>
+                <a href="clientdashboard.html" class="hover:text-ink-950 transition-colors">Client Dashboard</a>
+                <a href="card.html" class="hover:text-ink-950 transition-colors">Digital Card</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Scripts: Bilingual Toggle, Mobile Drawer & Scroll Reveal -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. Bilingual EN / ID Toggle with localStorage persistence
+            const htmlEl = document.documentElement;
+            const langToggle = document.getElementById('langToggle');
+            const langLabel = document.getElementById('langLabel');
+
+            const applyLang = (lang) => {
+                const safeLang = lang === 'id' ? 'id' : 'en';
+                htmlEl.setAttribute('lang', safeLang);
+                if (langLabel) {
+                    langLabel.textContent = safeLang === 'en' ? 'ID' : 'EN';
+                }
+                try {
+                    localStorage.setItem('prama_lang', safeLang);
+                } catch (_) {
+                    // Ignore storage restrictions
+                }
+            };
+
+            let savedLang = 'en';
+            try {
+                savedLang = localStorage.getItem('prama_lang') || 'en';
+            } catch (_) {}
+            applyLang(savedLang);
+
+            if (langToggle) {
+                langToggle.addEventListener('click', () => {
+                    const nextLang = htmlEl.getAttribute('lang') === 'id' ? 'en' : 'id';
+                    applyLang(nextLang);
+                });
+            }
+
+            // 2. Mobile Navigation Drawer
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const mobileMenu = document.getElementById('mobileMenu');
+            const mobileMenuIcon = document.getElementById('mobileMenuIcon');
+            const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+            const setMobileMenu = (open) => {
+                if (!mobileMenu || !mobileMenuBtn || !mobileMenuIcon) return;
+                mobileMenu.classList.toggle('hidden', !open);
+                mobileMenuBtn.setAttribute('aria-expanded', String(open));
+                mobileMenuIcon.className = open ? 'ph ph-x text-lg' : 'ph ph-list text-lg';
+            };
+
+            if (mobileMenuBtn) {
+                mobileMenuBtn.addEventListener('click', () => {
+                    const isHidden = mobileMenu.classList.contains('hidden');
+                    setMobileMenu(isHidden);
+                });
+            }
+
+            mobileLinks.forEach((link) => {
+                link.addEventListener('click', () => setMobileMenu(false));
+            });
+
+            // 3. Smooth Scroll Reveal (progressive enhancement)
+            const revealItems = document.querySelectorAll('.reveal');
+            if ('IntersectionObserver' in window && revealItems.length) {
+                htmlEl.classList.add('js-reveal');
+                const observer = new IntersectionObserver(
+                    (entries) => {
+                        entries.forEach((entry) => {
+                            if (entry.isIntersecting) {
+                                entry.target.classList.add('is-visible');
+                                observer.unobserve(entry.target);
+                            }
+                        });
+                    },
+                    { threshold: 0.08, rootMargin: '0px 0px -24px 0px' }
+                );
+                revealItems.forEach((el) => observer.observe(el));
+            }
+        });
+    </script>
+</body>
+</html>
